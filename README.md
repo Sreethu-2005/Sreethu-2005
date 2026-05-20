@@ -1,16 +1,20 @@
-## Hi there👋
+## Hi there 👋, I'm Sreethu!
 
-<!--
-**Sreethu-2005/Sreethu-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I am a Computer Engineering student at Women's Polytechnic College, Kaimanam,  
+💻 passionate about web development and creating visually appealing interactive experiences.
 
-Here are some ideas to get you started:
+### 💼 Skills
+- **Frontend:** HTML, CSS, JavaScript, React  
+- **Backend / Others:** Python  
+- **Tools & Design:** Git, Tailwind CSS, Framer Motion  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌟 Passionate About
+- Building modern and responsive websites  
+- UI/UX design with eye-catching animations  
+- Learning new technologies and frameworks  
+
+### 📫 Contact Me
+- Email: sreethuajeesh98@gmail.com  
+- Phone: 8590956761  
+
+⚡ Fun fact: I love combining colors, gradients, and animations to make websites feel alive!
