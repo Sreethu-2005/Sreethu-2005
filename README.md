@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I,am Sreethu 👋
 
 <!--
 **Sreethu-2005/Sreethu-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
